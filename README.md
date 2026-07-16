@@ -1,29 +1,60 @@
 # Hi, I'm Ananya Vishwakarma 👋
 
-I'm a recent Computer Science graduate who enjoys building full-stack web applications and learning new technologies. I like turning ideas into practical projects and have worked on applications involving real-time communication, AI integrations, and lead management.
+I'm a Computer Science graduate passionate about building full-stack web applications and solving real-world problems through software.
 
-I'm currently looking for Software Engineer and Full Stack Developer opportunities where I can learn, contribute, and grow as a developer.
+I enjoy working across the frontend and backend, exploring AI integrations, and continuously learning new technologies.
 
-## 🛠️ Tech Stack
+---
 
-React • JavaScript • Node.js • Express.js • FastAPI • Python • SQL • HTML • CSS • Tailwind CSS • Git
+## 🚀 Tech Stack
 
-## 🚀 Projects
+**Languages**
+- JavaScript
+- Python
+- SQL
+- HTML
+- CSS
 
-🚀 LeadTrack – Lead Management System
+**Frameworks & Libraries**
+- React.js
+- Node.js
+- Express.js
+- FastAPI
+- Tailwind CSS
 
-💬 Streamify – Real-time Chat & Video Calling
+**Tools**
+- Git
+- GitHub
+- MongoDB
+- SQLite
+- Vercel
+- Railway
 
-🤖 AI Article Writer – Gemini-powered content generation
+---
 
-♿ WCAG Compliance Tester – Accessibility testing tool
+## 💼 Featured Projects
+
+### 🚀 LeadTrack
+Lead Management System for organizing and tracking customer leads.
+
+### 💬 Streamify
+Real-time chat and video calling application.
+
+### 🤖 AI Article Writer
+Gemini-powered article generation and summarization platform.
+
+### ♿ WCAG Compliance Tester
+Accessibility testing tool based on WCAG guidelines.
+
+---
 
 ## 🌐 Portfolio
 
-https://mywebsite-eta-pink.vercel.app
+🔗 https://mywebsite-eta-pink.vercel.app
+
+---
 
 ## 📫 Connect
 
-📧 anvishwakarma52@gmail.com
-
-💼 LinkedIn: https://www.linkedin.com/in/ananya-vishwakarma-b059b22a5/
+- 📧 Email: anvishwakarma52@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/ananya-vishwakarma-b059b22a5/
