@@ -29,6 +29,7 @@ I enjoy working across the frontend and backend, exploring AI integrations, and 
 - SQLite
 - Vercel
 - Railway
+- Supabase
 
 ---
 
